@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riafit101 Coaching</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101010;color:#f4f1eb;font:16px system-ui,sans-serif}main{max-width:720px;margin:auto;padding:24px 18px 48px}header{letter-spacing:3px;font-size:13px;color:#d6b47a;border-bottom:1px solid #444;padding-bottom:16px}h1{font-size:clamp(38px,9vw,64px);line-height:1;letter-spacing:-2px;margin:12px 0}h2{font-size:22px;margin:24px 0 12px}p,small{color:#b9b6b0;line-height:1.5}.tag{color:#d6b47a;letter-spacing:2px;font-size:12px}.hero{margin-top:20px;position:relative;overflow:hidden;border-radius:14px;background:#222}.hero img{width:100%;height:clamp(270px,65vw,420px);object-fit:cover;object-position:center 35%;display:block}.hero:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75));pointer-events:none}.hero .overlay{position:absolute;bottom:18px;left:18px;z-index:1;color:white;font-weight:700;letter-spacing:2px;font-size:13px}.services{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.services span{border:1px solid #554a39;border-radius:30px;padding:7px 12px;font-size:13px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gallery img{width:100%;height:clamp(120px,29vw,200px);object-fit:cover;object-position:top;border-radius:9px}.gallery img:nth-child(2){object-position:center}.panel{background:#191919;border:1px solid #333;border-radius:14px;padding:18px;margin-top:24px}label{display:block;font-size:14px;margin:16px 0 6px}input,select,textarea{width:100%;padding:13px;background:#222;color:#fff;border:1px solid #444;border-radius:7px;font:inherit}button{width:100%;background:#d6b47a;color:#16130d;border:0;padding:15px;border-radius:8px;font:700 16px system-ui;margin-top:20px;cursor:pointer}small{display:block;margin-top:12px}footer{text-align:center;color:#d6b47a;letter-spacing:2px;font-size:12px;margin-top:28px}
+</style></head><body><main><header>RIAFIT101 COACHING</header>
+<div class="hero"><img src="1000200921.jpg" alt="Gym training portrait"><div class="overlay">RIAFIT101</div></div>
+<p class="tag">NEW YEAR OFFER</p><h1>Train with purpose.</h1><p>Personalized online coaching &amp; offline training. Build a routine that fits your goals.</p>
+<div class="services"><span>Diet planning</span><span>Workout programs</span><span>Progress tracking</span><span>Weekly check-ins</span></div>
+<h2>Training &amp; stage</h2><div class="gallery"><img src="1000200710.webp" alt="Competition front pose"><img src="1000200589.png" alt="Training and discipline poster"><img src="1000199338.jpg" alt="Competition stage pose"></div>
+<section class="panel"><h2>Coaching enquiry</h2><form id="enquiry">
+<label for="name">Full name</label><input id="name" name="name" required autocomplete="name">
+<label for="age">Age</label><input id="age" name="age" type="number" min="18" max="100" required>
+<label for="contact">Phone / WhatsApp</label><input id="contact" name="contact" type="tel" required autocomplete="tel">
+<label for="city">City</label><input id="city" name="city" required>
+<label for="type">Coaching type</label><select id="type" name="type"><option>Online coaching</option><option>Offline personal training</option></select>
+<label for="goal">Fitness goal</label><select id="goal" name="goal"><option>General fitness</option><option>Strength and muscle gain</option><option>Weight management</option><option>Other</option></select>
+<label for="experience">Training experience</label><select id="experience" name="experience"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<label for="package">Package interest</label><select id="package" name="package"><option>Discuss options</option><option>1 month</option><option>3 months</option><option>6 months</option></select>
+<label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Goals, schedule or dietary preferences"></textarea>
+<button type="submit">Enquire via WhatsApp</button><small>WhatsApp will open with your enquiry. Please press Send to complete it.</small><p id="status" role="status" aria-live="polite"></p></form></section><footer>TRAIN. EAT. PROGRESS.</footer></main>
+<script>
+document.getElementById('enquiry').addEventListener('submit',function(e){
+ e.preventDefault();
+ const fields=[['Full name','name'],['Age','age'],['Phone / WhatsApp','contact'],['City','city'],['Coaching type','type'],['Fitness goal','goal'],['Training experience','experience'],['Package interest','package'],['Notes','notes']];
+ const message='Riafit101 coaching enquiry\n'+fields.map(([label,id])=>label+': '+document.getElementById(id).value).join('\n');
+ window.location.href='https://wa.me/917760588862?text='+encodeURIComponent(message);
+});
+</script></body></html>
