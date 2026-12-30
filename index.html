@@ -1,28 +1,301 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riafit101 Coaching</title>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiaFit101 Coaching</title>
+
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101010;color:#f4f1eb;font:16px system-ui,sans-serif}main{max-width:720px;margin:auto;padding:24px 18px 48px}header{letter-spacing:3px;font-size:13px;color:#d6b47a;border-bottom:1px solid #444;padding-bottom:16px}h1{font-size:clamp(38px,9vw,64px);line-height:1;letter-spacing:-2px;margin:12px 0}h2{font-size:22px;margin:24px 0 12px}p,small{color:#b9b6b0;line-height:1.5}.tag{color:#d6b47a;letter-spacing:2px;font-size:12px}.hero{margin-top:20px;position:relative;overflow:hidden;border-radius:14px;background:#222}.hero img{width:100%;height:clamp(270px,65vw,420px);object-fit:cover;object-position:center 35%;display:block}.hero:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75));pointer-events:none}.hero .overlay{position:absolute;bottom:18px;left:18px;z-index:1;color:white;font-weight:700;letter-spacing:2px;font-size:13px}.services{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.services span{border:1px solid #554a39;border-radius:30px;padding:7px 12px;font-size:13px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gallery img{width:100%;height:clamp(120px,29vw,200px);object-fit:cover;object-position:top;border-radius:9px}.gallery img:nth-child(2){object-position:center}.panel{background:#191919;border:1px solid #333;border-radius:14px;padding:18px;margin-top:24px}label{display:block;font-size:14px;margin:16px 0 6px}input,select,textarea{width:100%;padding:13px;background:#222;color:#fff;border:1px solid #444;border-radius:7px;font:inherit}button{width:100%;background:#d6b47a;color:#16130d;border:0;padding:15px;border-radius:8px;font:700 16px system-ui;margin-top:20px;cursor:pointer}small{display:block;margin-top:12px}footer{text-align:center;color:#d6b47a;letter-spacing:2px;font-size:12px;margin-top:28px}
-</style></head><body><main><header>RIAFIT101 COACHING</header>
-<div class="hero"><img src="1000200921.jpg" alt="Gym training portrait"><div class="overlay">RIAFIT101</div></div>
-<p class="tag">NEW YEAR OFFER</p><h1>Train with purpose.</h1><p>Personalized online coaching &amp; offline training. Build a routine that fits your goals.</p>
-<div class="services"><span>Diet planning</span><span>Workout programs</span><span>Progress tracking</span><span>Weekly check-ins</span></div>
-<h2>Training &amp; stage</h2><div class="gallery"><img src="1000200710.webp" alt="Competition front pose"><img src="1000200589.png" alt="Training and discipline poster"><img src="1000199338.jpg" alt="Competition stage pose"></div>
-<section class="panel"><h2>Coaching enquiry</h2><form id="enquiry">
-<label for="name">Full name</label><input id="name" name="name" required autocomplete="name">
-<label for="age">Age</label><input id="age" name="age" type="number" min="18" max="100" required>
-<label for="contact">Phone / WhatsApp</label><input id="contact" name="contact" type="tel" required autocomplete="tel">
-<label for="city">City</label><input id="city" name="city" required>
-<label for="type">Coaching type</label><select id="type" name="type"><option>Online coaching</option><option>Offline personal training</option></select>
-<label for="goal">Fitness goal</label><select id="goal" name="goal"><option>General fitness</option><option>Strength and muscle gain</option><option>Weight management</option><option>Other</option></select>
-<label for="experience">Training experience</label><select id="experience" name="experience"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
-<label for="package">Package interest</label><select id="package" name="package"><option>Discuss options</option><option>1 month</option><option>3 months</option><option>6 months</option></select>
-<label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Goals, schedule or dietary preferences"></textarea>
-<button type="submit">Enquire via WhatsApp</button><small>WhatsApp will open with your enquiry. Please press Send to complete it.</small><p id="status" role="status" aria-live="polite"></p></form></section><footer>TRAIN. EAT. PROGRESS.</footer></main>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:#0b0b0b;
+color:#f5f1e9;
+font-family:Arial,sans-serif;
+}
+header{
+padding:20px 6%;
+border-bottom:1px solid #55452e;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+font-family:Georgia,serif;
+font-size:27px;
+color:#d6b47a;
+}
+.logo small{
+display:block;
+font:10px Arial;
+letter-spacing:4px;
+}
+a{text-decoration:none;color:inherit}
+.btn,button{
+display:inline-block;
+background:#d6b47a;
+color:#15110b;
+padding:14px 22px;
+border:0;
+border-radius:6px;
+font-weight:bold;
+font-size:15px;
+cursor:pointer;
+}
+.hero{
+padding:75px 7%;
+background:linear-gradient(135deg,#191714,#080808);
+border-bottom:1px solid #55452e;
+}
+.tag{
+color:#d6b47a;
+font-size:12px;
+letter-spacing:3px;
+}
+h1,h2{
+font-family:Georgia,serif;
+font-weight:normal;
+}
+h1{
+font-size:clamp(48px,10vw,90px);
+line-height:1.05;
+margin:20px 0;
+}
+em{color:#d6b47a}
+p{
+color:#c4c0ba;
+line-height:1.7;
+}
+section{
+padding:40px 7%;
+border-bottom:1px solid #30291f;
+}
+h2{
+font-size:34px;
+margin:12px 0;
+}
+.services{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+margin-top:24px;
+}
+.service{
+background:#151515;
+border:1px solid #514331;
+padding:22px 12px;
+text-align:center;
+border-radius:8px;
+}
+.service strong{
+color:#d6b47a;
+display:block;
+margin-bottom:8px;
+}
+form{
+background:#151515;
+padding:22px;
+border:1px solid #514331;
+border-radius:12px;
+}
+label{
+display:block;
+margin:16px 0 7px;
+font-size:14px;
+}
+input,select,textarea{
+width:100%;
+padding:13px;
+background:#222;
+color:white;
+border:1px solid #49443d;
+border-radius:6px;
+font:inherit;
+}
+button{width:100%;margin-top:20px}
+.footer{
+text-align:center;
+padding:45px 7%;
+background:#181510;
+}
+.whatsapp{
+display:inline-block;
+border:1px solid #d6b47a;
+color:#d6b47a;
+padding:12px 18px;
+border-radius:6px;
+}
+small{color:#aaa;line-height:1.5}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">RiaFit101
+<small>COACHING</small>
+</div>
+<a class="btn" href="#enquiry">Join Now</a>
+</header>
+
+<div class="hero">
+<div class="tag">PERSONAL FITNESS COACHING</div>
+<h1>Train with<br><em>purpose.</em></h1>
+<p>Personalized online coaching and offline training.
+Build strength, discipline and consistency.</p>
+<a class="btn" href="#enquiry">Start Your Journey →</a>
+</div>
+
+<section>
+<div class="tag">ABOUT RIAFIT101</div>
+<h2>More than just a <em>workout.</em></h2>
+<p>Personalized training, nutrition guidance and
+accountability to help you build a stronger, healthier
+version of yourself.</p>
+<p><em>Stronger everyday.</em></p>
+</section>
+
+<section>
+<div class="tag">WHAT WE OFFER</div>
+<h2>Coaching Services</h2>
+
+<div class="services">
+<div class="service">
+<strong>01</strong>
+Online & Offline Training
+</div>
+<div class="service">
+<strong>02</strong>
+Customized Diet Plans
+</div>
+<div class="service">
+<strong>03</strong>
+Workout Programs
+</div>
+<div class="service">
+<strong>04</strong>
+Progress Tracking
+</div>
+<div class="service">
+<strong>05</strong>
+Meal Check-ins
+</div>
+<div class="service">
+<strong>06</strong>
+WhatsApp Support
+</div>
+</div>
+</section>
+
+<section>
+<div class="tag">GET IN TOUCH</div>
+<h2>Coaching Enquiry</h2>
+<p>Fill in your details to get started.</p>
+
+<form id="enquiry"
+action="https://formspree.io/f/mwlbzepy"
+method="POST">
+
+<label>Full Name</label>
+<input name="Full Name" required>
+
+<label>Age</label>
+<input name="Age" type="number" min="18" required>
+
+<label>Phone / WhatsApp</label>
+<input name="Phone" type="tel" required>
+
+<label>Email Address</label>
+<input name="email" type="email" required>
+
+<label>City</label>
+<input name="City" required>
+
+<label>Coaching Type</label>
+<select name="Coaching Type" required>
+<option value="">Select coaching</option>
+<option>Online Coaching</option>
+<option>Offline Personal Training</option>
+</select>
+
+<label>Fitness Goal</label>
+<select name="Fitness Goal" required>
+<option value="">Select goal</option>
+<option>Weight Management</option>
+<option>Muscle Gain</option>
+<option>Strength Training</option>
+<option>General Fitness</option>
+<option>Competition Preparation</option>
+<option>Other</option>
+</select>
+
+<label>Training Experience</label>
+<select name="Experience" required>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<label>Package Duration</label>
+<select name="Package">
+<option>1 Month</option>
+<option>3 Months</option>
+<option>6 Months</option>
+<option>Discuss Options</option>
+</select>
+
+<label>Additional Details</label>
+<textarea name="Notes" rows="4"
+placeholder="Tell me about your goals"></textarea>
+
+<button type="submit">Submit Enquiry →</button>
+</form>
+
+<p>Prefer to contact me directly?</p>
+<a class="whatsapp"
+href="https://wa.me/917760588862">
+Chat on WhatsApp
+</a>
+</section>
+
+<div class="footer">
+<div class="tag">READY TO TRANSFORM?</div>
+<h2>Start Your Fitness Journey</h2>
+<p>Build strength. Stay consistent. Trust the process.</p>
+<a class="btn" href="#enquiry">Get Started →</a>
+</div>
+
 <script>
-document.getElementById('enquiry').addEventListener('submit',function(e){
- e.preventDefault();
- const fields=[['Full name','name'],['Age','age'],['Phone / WhatsApp','contact'],['City','city'],['Coaching type','type'],['Fitness goal','goal'],['Training experience','experience'],['Package interest','package'],['Notes','notes']];
- const message='Riafit101 coaching enquiry\n'+fields.map(([label,id])=>label+': '+document.getElementById(id).value).join('\n');
- window.location.href='https://wa.me/917760588862?text='+encodeURIComponent(message);
+document.getElementById("enquiry")
+.addEventListener("submit",async function(e){
+e.preventDefault();
+const form=this;
+const button=form.querySelector("button");
+button.disabled=true;
+button.textContent="Submitting...";
+
+try{
+const response=await fetch(form.action,{
+method:"POST",
+body:new FormData(form),
+headers:{"Accept":"application/json"}
 });
-</script></body></html>
+
+if(response.ok){
+form.reset();
+button.textContent="Enquiry Submitted ✓";
+}else{
+throw new Error("Submission failed");
+}
+}catch(error){
+button.textContent="Try Again";
+alert("Could not submit. Please try again.");
+}
+button.disabled=false;
+});
+</script>
+
+</body>
+</html>
